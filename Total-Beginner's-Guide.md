@@ -52,7 +52,10 @@ pip --version
 
 You can use any text editor or IDE that you like, but this guide will show you how to set up VS Code. The official guide for working with VS Code and WSL is [here](https://code.visualstudio.com/docs/remote/wsl). For beginners, you really only need to follow the "Getting started" section.
 
-Once you have VS Code and the WSL extension installed, you can open VS Code in WSL (in your current directory) by running `code .`
+Once you have VS Code and the WSL extension installed, you can open VS Code in WSL (in your current directory) by running
+```
+code .
+```
 
 Since `tombo-py` is written in Python, you will also need the [VS Code Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Make sure you install the extension in your WSL environment.
 
