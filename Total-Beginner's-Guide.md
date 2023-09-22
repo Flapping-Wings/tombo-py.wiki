@@ -75,7 +75,7 @@ Then install `venv` with the command
 pip install venv
 ```
 
-To set up a virtual environment for `tombo-py`, you first need to clone the repository onto your machine. Run the following command to so:
+To set up a virtual environment for `tombo-py`, you first need to clone the repository onto your machine. Run the following command to do so:
 ```
 git clone https://github.com/Flapping-Wings/tombo-py.git
 ```
