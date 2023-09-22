@@ -1,0 +1,90 @@
+Total beginners to programming may not have the necessary programs and environment that the README assumes you already have. This guide is for such users. 
+
+This guide shows how to:
+1. Set up a Unix-like environment
+2. Install Git
+3. Install Python and pip
+4. Set up VS Code
+5. Set up a Python virtual environment
+
+Note that this guide is mostly for Windows users because I, the writer, am not very familiar with macOS. However, there are plenty of guides online that will show you how to do each of these steps, for both macOS and Windows.
+
+Beginners will also likely have to learn to be comfortable with working in a Unix terminal, for which there are many guides online.
+
+## Set up a Unix-like environment
+
+macOS users already have a Unix-like environment, so this section is only for Windows users. For this, I suggest using WSL (Windows Subsystem for Linux) and Ubuntu. Ubuntu's official guide can here found [here](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview).
+
+## Install Git
+
+Ubuntu should come with Git pre-installed. The following command will print your version of Git if it is installed:
+```
+git --version
+```
+If it is not installed, you can install Git with the commands
+```
+sudo apt update
+sudo apt install git
+```
+
+## Install Python and pip
+
+Ubuntu should come with Python 3 pre-installed. Check if Python is already installed with
+```
+python3 --version
+```
+However, if you need to install it again for whatever reason, you can do so with the commands
+```
+sudo apt update
+sudo apt install python3
+```
+You can then install pip, a Python package manager, with
+```
+sudo apt update
+sudo apt install python3-pip
+```
+Check that pip was correctly installed by running
+```
+pip --version
+```
+
+## Set up VS Code
+
+You can use any text editor or IDE that you like, but this guide will show you how to set up VS Code. The official guide for working with VS Code and WSL is [here](https://code.visualstudio.com/docs/remote/wsl). For beginners, you really only need to follow the "Getting started" section.
+
+Once you have VS Code and the WSL extension installed, you can open VS Code in WSL (in your current directory) by running `code .`
+
+Since `tombo-py` is written in Python, you will also need the [VS Code Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Make sure you install the extension in your WSL environment.
+
+## Set up a Python virtual environment
+
+Python virtual environments are a way to isolate different Python programs so that there are no conflicts between their dependencies. To create virtual environments, we will be using the `venv` module.
+
+In order to use `venv`, Ubuntu users will first need to run the commands
+```
+sudo apt update
+sudo apt install python3.10-venv
+```
+You may need to replace `3.10` with the version of Python that you have installed.
+
+Then install `venv` with the command
+```
+pip install venv
+```
+
+To set up a virtual environment for `tombo-py`, you first need to clone the repository onto your machine. Run the following command to so:
+```
+git clone https://github.com/Flapping-Wings/tombo-py.git
+```
+If the url above is outdated, you can find the latest url for the repository by clicking the green "<> Code" button on the repository's main page.
+
+You can then navigate into the clone repository and create a virtual environment with the following:
+```
+cd tombo-py # navigate into the directory
+python3 -m venv venv # create a virtual environment called venv
+``
+
+The second `venv` is the name of the newly created virtual environment. It's a little confusing, but it is standard practice to name it this way. Ubuntu users can now activate the virtual environment by running
+```
+source venv/bin/activate
+```
