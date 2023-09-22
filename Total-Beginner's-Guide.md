@@ -79,7 +79,7 @@ To set up a virtual environment for `tombo-py`, you first need to clone the repo
 ```
 git clone https://github.com/Flapping-Wings/tombo-py.git
 ```
-If the url above is outdated, you can find the latest url for the repository by clicking the green "<> Code" button on the repository's main page.
+If the URL above is outdated, you can find the latest URL for the repository by clicking the green "<> Code" button on the repository's main page.
 
 You can then navigate into the clone repository and create a virtual environment with the following:
 ```
