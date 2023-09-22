@@ -57,7 +57,7 @@ Once you have VS Code and the WSL extension installed, you can open VS Code in W
 code .
 ```
 
-Since `tombo-py` is written in Python, you will also need the [VS Code Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Make sure you install the extension in your WSL environment.
+Since `tombo-py` is written in Python, you will also need the [VS Code Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python). Make sure you install the extension in your WSL environment. You can do this opening VS Code in WSL with the above command, navigating to the Extensions tab on the left, and searching for the Python extension.
 
 ## Set up a Python virtual environment
 
