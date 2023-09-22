@@ -84,7 +84,14 @@ cd tombo-py # navigate into the directory
 python3 -m venv venv # create a virtual environment called venv
 ``
 
-The second `venv` is the name of the newly created virtual environment. It's a little confusing, but it is standard practice to name it this way. Ubuntu users can now activate the virtual environment by running
+The second `venv` is the name of the newly created virtual environment. It's a little confusing, but it is standard practice to name it this way. You can now activate the virtual environment by running
 ```
 source venv/bin/activate
 ```
+
+The name of your virtual environment will appear in your shell prompt when it is active. When you follow the instructions in the README, you do so while your virtual environment is active. You can deactivate the virtual environment by running
+```
+deactivate
+```
+
+If you are using VS Code and have the Python extension installed, then VS Code will automatically activate the virtual environment in a Python project directory. You should see the name of the virtual environment in the bottom right.
