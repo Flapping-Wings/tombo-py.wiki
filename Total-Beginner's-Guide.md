@@ -13,7 +13,7 @@ Beginners will also likely have to learn to be comfortable with working in a Uni
 
 ## Set up a Unix-like environment
 
-macOS users already have a Unix-like environment, so this section is only for Windows users. For this, I suggest using WSL (Windows Subsystem for Linux) and Ubuntu. Ubuntu's official guide can here found [here](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview).
+macOS users already have a Unix-like environment, so this section is only for Windows users. For this, I suggest using WSL (Windows Subsystem for Linux) and Ubuntu. Ubuntu's official guide can be found [here](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview).
 
 ## Install Git
 
