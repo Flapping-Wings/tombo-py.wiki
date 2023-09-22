@@ -1,6 +1,6 @@
 Total beginners to programming may not have the necessary programs and environment that the README assumes you already have. This guide is for such users. 
 
-This guide shows how to:
+This guide shows you how to:
 1. Set up a Unix-like environment
 2. Install Git
 3. Install Python and pip
