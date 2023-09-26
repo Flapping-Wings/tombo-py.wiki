@@ -9,7 +9,7 @@ This guide shows you how to:
 
 Note that this guide is mostly for Windows users because I, the writer, am not very familiar with macOS. However, there are plenty of guides online that will show you how to do each of these steps, for both macOS and Windows.
 
-Beginners will also likely have to learn to be comfortable with working in a Unix terminal, for which there are many guides online.
+Beginners will also likely have to learn to be comfortable with working in a Unix terminal, for which there are many guides online. You will also have to become familiar with Git and GitHub, for which I suggest the [Atlassian tutorial](https://www.atlassian.com/git/tutorials) and the [official GitHub docs](https://docs.github.com/en/get-started).
 
 ## Set up a Unix-like environment
 
@@ -97,4 +97,4 @@ The name of your virtual environment will appear in your shell prompt when it is
 deactivate
 ```
 
-If you are using VS Code and have the Python extension installed, then VS Code will automatically activate the virtual environment in a Python project directory. You should see the name of the virtual environment in the bottom right.
+If you are using VS Code and have the Python extension installed and you open a Python project directory with a virtual environment in it, VS Code will automatically activate the virtual environment for you. You should see the name of the virtual environment in the bottom right.
