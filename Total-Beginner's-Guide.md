@@ -97,4 +97,4 @@ The name of your virtual environment will appear in your shell prompt when it is
 deactivate
 ```
 
-If you are using VS Code and have the Python extension installed and you open a Python project directory with a virtual environment in it, VS Code will automatically activate the virtual environment for you. You should see the name of the virtual environment in the bottom right.
+If you are using VS Code and have the Python extension installed and you open a Python project directory with a virtual environment in it, VS Code will automatically activate the virtual environment for you. You should see the name of the virtual environment in the status bar in the bottom right.
